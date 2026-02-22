@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Hazzale Blue Premium Electronics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card { 
+            background: rgba(30, 41, 59, 0.5); 
+            backdrop-filter: blur(16px); 
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-extrabold italic tracking-tighter text-blue-500">
+                HAZZALE <span class="text-white">BLUE</span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-400">
+                <a href="index.html" class="hover:text-blue-500 transition">Home</a>
+                <a href="about.html" class="hover:text-blue-500 transition">About</a>
+                <a href="contact.html" class="text-blue-500 border-b-2 border-blue-500">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-12 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-black mb-4">Let's Talk <span class="text-blue-600">Tech.</span></h1>
+        <p class="text-slate-400 max-w-2xl mx-auto">Have a specific requirement or need a bulk quote? Reach out to our Delhi-NCR concierge team.</p>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-12 grid lg:grid-cols-5 gap-12">
+        
+        <div class="lg:col-span-2 space-y-8">
+            <div class="glass-card p-8 rounded-3xl">
+                <h3 class="text-xl font-bold mb-6">Direct Channels</h3>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="p-3 bg-blue-500/10 rounded-lg text-blue-500">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-500 uppercase tracking-widest font-bold">Call Us</p>
+                            <p class="text-lg">+91 98XXX XXXXX</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="p-3 bg-green-500/10 rounded-lg text-green-500">
+                            <i data-lucide="message-square"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-500 uppercase tracking-widest font-bold">WhatsApp</p>
+                            <a href="https://wa.me/919800000000" class="text-lg hover:text-green-500 transition underline underline-offset-4 text-white">Chat with an Expert</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="p-3 bg-blue-500/10 rounded-lg text-blue-500">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-500 uppercase tracking-widest font-bold">Showroom</p>
+                            <p class="text-lg">Nehru Place, New Delhi, 110019</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full h-64 rounded-3xl overflow-hidden grayscale contrast-125 border border-slate-800">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14018.903429845348!2d77.2415147493237!3d28.547219901768656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3c564da1531%3A0x633499426f8d16d!2sNehru%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1714567890123!5m2!1sen!2sin" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="lg:col-span-3">
+            <form action="#" class="glass-card p-8 md:p-12 rounded-3xl space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-sm font-semibold text-slate-400">Full Name</label>
+                        <input type="text" placeholder="John Doe" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white transition">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-semibold text-slate-400">Email Address</label>
+                        <input type="email" placeholder="john@example.com" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white transition">
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-semibold text-slate-400">Product Inquiry</label>
+                    <select class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white appearance-none transition">
+                        <option>General Inquiry</option>
+                        <option>Apple Products (iPhone/iPad)</option>
+                        <option>Professional Cameras</option>
+                        <option>Storage Solutions (HDD/SSD)</option>
+                        <option>CCTV & Security</option>
+                    </select>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-semibold text-slate-400">Message</label>
+                    <textarea rows="5" placeholder="Tell us what you are looking for..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white transition"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl transition transform active:scale-95 flex items-center justify-center gap-2">
+                    <i data-lucide="send" class="w-5 h-5"></i> Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-slate-900 mt-12 text-center text-slate-500 text-sm">
+        <p>&copy; 2024 Hazzale Blue. All rights reserved. | Nehru Place, Delhi</p>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>

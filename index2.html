@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazzale Blue | Premium Electronics Delhi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); }
+        .category-card:hover { box-shadow: 0 0 20px rgba(37, 99, 235, 0.3); }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-blue-500/30">
+
+    <nav class="fixed top-0 w-full z-50 glass border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-extrabold italic tracking-tighter text-blue-500">
+                HAZZALE <span class="text-white">BLUE</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-slate-400">
+                <a href="#home" class="hover:text-blue-500 transition">Home</a>
+                <a href="#categories" class="hover:text-blue-500 transition">Categories</a>
+                <a href="#about" class="hover:text-blue-500 transition">About</a>
+                <a href="#contact" class="hover:text-blue-500 transition">Contact</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-slate-100">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-slate-950 flex flex-col items-center justify-center space-y-8 text-2xl font-bold hidden">
+        <button id="close-menu" class="absolute top-8 right-8"><i data-lucide="x" class="w-10 h-10"></i></button>
+        <a href="#home" onclick="toggleMenu()">Home</a>
+        <a href="#categories" onclick="toggleMenu()">Categories</a>
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <section id="home" class="pt-40 pb-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+                Premium Electronics. <br><span class="text-blue-600">Direct to You.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 mb-10 leading-relaxed">
+                Delhi's most trusted source for Cameras, Hard Drives, CCTV, and Apple Gear. 
+                Skip the checkout queues—order directly on WhatsApp.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#categories" class="px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-full font-bold transition transform hover:scale-105">
+                    Explore Categories
+                </a>
+                <a href="#contact" class="px-8 py-4 border border-slate-700 hover:border-blue-500 rounded-full font-bold transition">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="py-20 px-6 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center md:text-left">Browse Our Catalog</h2>
+        <div id="category-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            </div>
+    </section>
+
+    <section id="about" class="py-20 px-6 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div class="text-center p-8 bg-slate-900 rounded-2xl border border-slate-800">
+                <i data-lucide="shield-check" class="w-12 h-12 text-blue-500 mx-auto mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">100% Original</h3>
+                <p class="text-slate-400">Genuine products with official brand warranties.</p>
+            </div>
+            <div class="text-center p-8 bg-slate-900 rounded-2xl border border-slate-800">
+                <i data-lucide="truck" class="w-12 h-12 text-blue-500 mx-auto mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Delhi-NCR Fast Delivery</h3>
+                <p class="text-slate-400">Same-day or next-day delivery across the capital region.</p>
+            </div>
+            <div class="text-center p-8 bg-slate-900 rounded-2xl border border-slate-800">
+                <i data-lucide="zap" class="w-12 h-12 text-blue-500 mx-auto mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Best Market Prices</h3>
+                <p class="text-slate-400">Competitive pricing on top-tier professional gear.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal-overlay" class="fixed inset-0 bg-black/80 z-[100] hidden flex items-center justify-center p-6">
+        <div class="bg-slate-900 border border-slate-700 max-w-lg w-full rounded-3xl p-8 relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white"><i data-lucide="x"></i></button>
+            <div id="modal-content" class="text-center">
+                </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="py-20 px-6 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-2xl font-extrabold italic text-blue-500 mb-4">HAZZALE BLUE</div>
+                <p class="text-slate-400 max-w-xs">The premium hub for electronics in Delhi. Professional gear for professional creators.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Quick Links</h4>
+                <ul class="text-slate-400 space-y-2">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Store Info</h4>
+                <p class="text-slate-400">Nehru Place, New Delhi, 110019</p>
+                <p class="text-slate-400">Phone: +91 98XXX XXXXX</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-slate-900 text-center text-slate-500 text-sm">
+            &copy; 2024 Hazzale Blue. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // --- DATA ---
+        const categories = [
+            { id: 1, name: "Cameras", brands: "Sony, Canon, Nikon", icon: "camera" },
+            { id: 2, name: "CCTV Systems", brands: "Hikvision, CP Plus, Dahua", icon: "video" },
+            { id: 3, name: "Hard Drives", brands: "Seagate, WD, Samsung", icon: "hard-drive" },
+            { id: 4, name: "iPhones", brands: "All iPhone 15 & 16 Models", icon: "smartphone" },
+            { id: 5, name: "iPads", brands: "iPad Pro, Air, Mini", icon: "tablet" },
+            { id: 6, name: "Laptops", brands: "MacBook, Dell XPS, HP", icon: "laptop" },
+            { id: 7, name: "Gaming Consoles", brands: "PS5, Xbox, Nintendo", icon: "gamepad-2" },
+            { id: 8, name: "Audio Gear", brands: "Bose, Sony, Marshall", icon: "headphones" },
+            { id: 9, name: "Storage Cards", brands: "SanDisk, Lexar, Sony", icon: "sd-card" },
+            { id: 10, name: "Studio Lights", brands: "Godox, Aputure", icon: "sun" },
+            { id: 11, name: "Keyboards", brands: "Logitech, Keychron", icon: "keyboard" },
+            { id: 12, name: "PC Monitors", brands: "LG, Samsung, BenQ", icon: "monitor" }
+        ];
+
+        // --- RENDER GRID ---
+        const grid = document.getElementById('category-grid');
+        categories.forEach(cat => {
+            const card = document.createElement('div');
+            card.className = "category-card group bg-slate-900 border border-slate-800 p-8 rounded-2xl cursor-pointer transition-all duration-300";
+            card.onclick = () => openModal(cat);
+            card.innerHTML = `
+                <div class="mb-6 inline-block p-4 bg-slate-950 rounded-xl group-hover:text-blue-500 transition">
+                    <i data-lucide="${cat.icon}" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold uppercase tracking-wider mb-2">${cat.name}</h3>
+                <p class="text-slate-500 text-sm">Brands: ${cat.brands}</p>
+            `;
+            grid.appendChild(card);
+        });
+
+        // --- MODAL LOGIC ---
+        const modal = document.getElementById('modal-overlay');
+        const modalContent = document.getElementById('modal-content');
+
+        function openModal(cat) {
+            modalContent.innerHTML = `
+                <div class="mb-6 flex justify-center text-blue-500">
+                    <i data-lucide="${cat.icon}" class="w-16 h-16"></i>
+                </div>
+                <h2 class="text-3xl font-bold mb-4 uppercase">${cat.name}</h2>
+                <p class="text-slate-400 mb-8">We stock the latest models and genuine accessories for ${cat.name}. Contact our team for the best bulk pricing and availability in Delhi-NCR.</p>
+                <a href="https://wa.me/919800000000?text=Hi, I want to know about ${cat.name}" 
+                   target="_blank"
+                   class="inline-flex items-center justify-center gap-2 w-full py-4 bg-green-600 hover:bg-green-700 rounded-xl font-bold text-white transition">
+                    <i data-lucide="message-circle"></i> Inquire on WhatsApp
+                </a>
+            `;
+            modal.classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+
+        // --- MOBILE MENU ---
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeBtn = document.getElementById('close-menu');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+        closeBtn.addEventListener('click', toggleMenu);
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
