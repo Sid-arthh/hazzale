@@ -9,18 +9,36 @@
 </head>
 <body class="bg-slate-950 text-white font-['Inter']">
 
-    <nav class="w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="index.html" class="text-2xl font-extrabold italic text-blue-500">HAZZALE BLUE</a>
-            <div class="hidden md:flex space-x-8 text-slate-400">
-                <a href="index.html" class="hover:text-blue-500">Home</a>
-                <a href="about.html" class="text-blue-500 font-bold">About</a>
-                <a href="contact.html" class="hover:text-blue-500">Contact</a>
+            <a href="index.html" class="text-2xl font-extrabold italic tracking-tighter text-blue-500">
+                HAZZALE <span class="text-white">BLUE</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-slate-400">
+                <a href="index.html" class="hover:text-blue-500 transition">Home</a>
+                <a href="index.html#categories" class="hover:text-blue-500 transition">Categories</a>
+                <a href="about.html" class="text-blue-500 border-b-2 border-blue-500">About</a>
+                <a href="contact.html" class="hover:text-blue-500 transition">Contact</a>
             </div>
+
+            <button id="menu-btn" class="md:hidden text-slate-100 hover:text-blue-500 transition">
+                <i data-lucide="menu"></i>
+            </button>
         </div>
     </nav>
 
-    <section class="py-24 px-6 max-w-4xl mx-auto text-center">
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-slate-950 flex flex-col items-center justify-center space-y-8 text-2xl font-bold hidden">
+        <button id="close-menu" class="absolute top-8 right-8 text-slate-500 hover:text-white transition">
+            <i data-lucide="x" class="w-10 h-10"></i>
+        </button>
+        <a href="index.html" class="hover:text-blue-500 transition">Home</a>
+        <a href="index.html#categories" class="hover:text-blue-500 transition">Categories</a>
+        <a href="about.html" class="hover:text-blue-500 transition">About</a>
+        <a href="contact.html" class="hover:text-blue-500 transition">Contact</a>
+    </div>
+
+    <section class="pt-32 pb-16 px-6 max-w-4xl mx-auto text-center">
         <h1 class="text-5xl font-bold mb-6">Delhi’s Tech Authority</h1>
         <p class="text-xl text-slate-400">Founded on the principle of providing high-end electronics without the retail markup. We are Hazzale Blue.</p>
     </section>
@@ -50,6 +68,21 @@
         </div>
     </section>
 
-    <script>lucide.createIcons();</script>
+    <footer class="py-12 border-t border-slate-900 mt-12 text-center text-slate-500 text-sm">
+        <p>© 2026 Hazzale Blue. All rights reserved. | Nehru Place, Delhi</p>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle Logic
+        function toggleMenu() { 
+            document.getElementById('mobile-menu').classList.toggle('hidden'); 
+        }
+        
+        document.getElementById('menu-btn').addEventListener('click', toggleMenu);
+        document.getElementById('close-menu').addEventListener('click', toggleMenu);
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
 </body>
 </html>
